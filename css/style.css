@@ -43,3 +43,93 @@ button {
     border-radius: 8px;
     cursor: pointer;
 }
+
+/* PÁGINA INICIAL */
+
+body {
+    background: #000000;
+    color: white;
+}
+
+.topo {
+    background: white;
+    color: black;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+}
+
+.pedir {
+    background: #ff0808;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.inicio {
+    max-width: 1000px;
+    margin: 100px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.apresentacao img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.apresentacao h1 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.apresentacao p {
+    margin: 15px 0;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.links a {
+    background: #ff0808;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    background: #cc0000;
+    transform: scale(1.02);
+}
+
+/* CELULARES */
+
+@media (max-width: 700px) {
+
+    .inicio {
+        grid-template-columns: 1fr;
+        margin: 40px auto;
+        gap: 30px;
+    }
+
+    .apresentacao h1 {
+        font-size: 30px;
+    }
+
+}
