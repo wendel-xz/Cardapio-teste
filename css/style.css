@@ -47,7 +47,7 @@ button {
 /* PÁGINA INICIAL */
 
 body {
-    background: #000000;
+    background: rgb(90, 68, 68);
     color: white;
 }
 
@@ -102,8 +102,8 @@ body {
 }
 
 .links a {
-    background: #ff0808;
-    color: white;
+    background: #F4B6C2;
+    color: rgb(90, 68, 68);
     text-decoration: none;
     text-align: center;
     padding: 15px;
@@ -114,7 +114,7 @@ body {
 }
 
 .links a:hover {
-    background: #cc0000;
+    background: #E99AAA;
     transform: scale(1.02);
 }
 
