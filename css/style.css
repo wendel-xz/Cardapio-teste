@@ -47,7 +47,7 @@ button {
 /* PÁGINA INICIAL */
 
 body {
-    background: rgb(90, 68, 68);
+    background: rgb(58, 44, 44);
     color: white;
 }
 
@@ -103,7 +103,7 @@ body {
 
 .links a {
     background: #F4B6C2;
-    color: rgb(90, 68, 68);
+    color: rgb(63, 47, 47);
     text-decoration: none;
     text-align: center;
     padding: 15px;
